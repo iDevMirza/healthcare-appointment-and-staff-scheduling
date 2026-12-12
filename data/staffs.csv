@@ -1,0 +1,7 @@
+staff_id,role,start_time,end_time,cost
+D01,Doctor,09:00 AM,10:00 AM,40
+D02,Doctor,10:00 AM,12:00 PM,75
+D03,Doctor,09:00 AM,12:00 PM,100
+N01,Nurse,09:00 AM,10:00 AM,20
+N02,Nurse,10:00 AM,12:00 PM,35
+N03,Nurse,09:00 AM,12:00 PM,60

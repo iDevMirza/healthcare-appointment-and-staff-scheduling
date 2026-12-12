@@ -1,0 +1,9 @@
+patient_id,priority,preferred_time,duration
+P01,High,09:00 AM,30
+P02,Medium,09:00 AM,30
+P03,Low,09:00 AM,15
+P04,High,10:00 AM,30
+P05,Medium,10:00 AM,30
+P06,High,10:30 AM,15
+P07,Low,11:00 AM,15
+P08,Medium,11:00 AM,30
